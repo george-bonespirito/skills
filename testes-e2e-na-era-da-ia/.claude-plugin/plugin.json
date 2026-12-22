@@ -1,0 +1,13 @@
+{
+  "name": "testes-e2e-na-era-da-ia",
+  "description": "Plan, structure, review, and govern E2E test suites (especially Playwright) in projects that use AI agents: CI layers, agent commit/discard rules, feature flags, flake quarantine, and LLM feature tests.",
+  "version": "0.1.0",
+  "author": {
+    "name": "George Bonespirito",
+    "email": "george@bonespirito.com"
+  },
+  "homepage": "https://github.com/george-bonespirito/skills",
+  "repository": "https://github.com/george-bonespirito/skills",
+  "license": "MIT",
+  "keywords": ["e2e", "playwright", "testing", "ci", "feature-flags", "flakes", "llm", "ai-agents"]
+}

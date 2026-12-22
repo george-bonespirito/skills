@@ -21,6 +21,11 @@
       "name": "check-after-implementation",
       "source": "./check-after-implementation",
       "description": "After any code implementation: run quality + security gates in a fix-and-recheck loop until blocking targets are green; same gate set must run as a blocking GitHub Actions job."
+    },
+    {
+      "name": "testes-e2e-na-era-da-ia",
+      "source": "./testes-e2e-na-era-da-ia",
+      "description": "Plan, structure, review, and govern E2E test suites (especially Playwright) in projects that use AI agents: CI layers, agent commit/discard rules, feature flags, flake quarantine, and LLM feature tests."
     }
   ]
 }
