@@ -23,6 +23,7 @@ Glossário completo em [`CONTEXT.md`](./CONTEXT.md). Decisões de arquitetura em
 |---|---|---|
 | [`check-after-implementation/`](./check-after-implementation) | Após implementação: gates de qualidade e segurança em loop até ficarem verdes; twin bloqueante no GitHub Actions. | `/plugin install check-after-implementation@torgge-skills` |
 | [`draw-io/`](./draw-io) | Gera diagramas draw.io editáveis e exporta como SVG com _house-theme_ flat/`adaptiveColors` (XML embarcado, legível em light/dark). | `/plugin install draw-io@torgge-skills` |
+| [`testes-e2e-na-era-da-ia/`](./testes-e2e-na-era-da-ia) | Planeja, estrutura e governa suítes E2E (especialmente Playwright) com agentes de IA: camadas no CI, regras de commit/descarte, feature flags, quarentena de flakes e testes de features com LLM. | `/plugin install testes-e2e-na-era-da-ia@torgge-skills` |
 
 ## Instalação
 

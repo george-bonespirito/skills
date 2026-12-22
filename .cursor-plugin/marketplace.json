@@ -15,6 +15,11 @@
       "name": "konsist-run-skill",
       "source": "./konsist-run-skill",
       "description": "Run-skill for the Konsist Kotlin static-analysis library: a container-first driver that scopes Kotlin and asserts architecture rules via the Konsist API, plus the from-source build gotchas."
+    },
+    {
+      "name": "testes-e2e-na-era-da-ia",
+      "source": "./testes-e2e-na-era-da-ia",
+      "description": "Plan, structure, review, and govern E2E test suites (especially Playwright) in projects that use AI agents: CI layers, agent commit/discard rules, feature flags, flake quarantine, and LLM feature tests."
     }
   ]
 }
