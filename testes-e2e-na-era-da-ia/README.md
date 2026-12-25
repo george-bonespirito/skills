@@ -6,7 +6,9 @@ Skill para agentes de IA: ao planejar, estruturar, revisar ou configurar suítes
 
 ```
 skills/testes-e2e-na-era-da-ia/
-  SKILL.md   princípio central, camadas no CI, governança para agentes, review/flakes, Playwright, feature flags e LLM
+  SKILL.md                    fluxo do rascunho ao gate, camadas, review, reparo e flake, governança, flags e LLM
+  references/playwright.md    configuração executada do gate, reporter contra teste pulado, mock e agentes
+  references/evidencias.md    fonte e força de cada regra: estudo, documentação, prática ou heurística
 ```
 
 ## Instalação
