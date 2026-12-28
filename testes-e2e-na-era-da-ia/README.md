@@ -23,6 +23,14 @@ skills/testes-e2e-na-era-da-ia/
 - Projeto com suíte E2E (Playwright ou equivalente) e pipeline de CI
 - Agente que possa ler/editar testes, tags, `playwright.config` e regras do repositório (`CLAUDE.md` / `AGENTS.md`)
 
+## Avaliar a skill
+
+`evals/` traz sete pedidos reais: seis em que a skill deve agir e um sem relação, em que não deve. Cada um roda com e sem o plugin, para medir a diferença. Precisa do Claude Code logado e consome o seu plano.
+
+```bash
+claude plugin eval . --scaffold --no-publish --judge-model sonnet --allow-tools Edit Write --disallow-tools Agent
+```
+
 ## Licença
 
 MIT — veja [LICENSE](LICENSE).
